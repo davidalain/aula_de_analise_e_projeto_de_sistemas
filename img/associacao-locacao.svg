@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.6"/></marker>
+  <marker id="aberta_amber" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.8"/></marker>
+  <marker id="aberta_verm" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b91c1c" stroke-width="1.8"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="40" width="210" height="34" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="20" y="40" width="210" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="125.0" y="64" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Cliente</text>
+<rect x="445" y="40" width="210" height="34" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="445" y="40" width="210" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="550.0" y="64" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Locacao</text>
+<rect x="870" y="40" width="210" height="34" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="870" y="40" width="210" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="975.0" y="64" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Veiculo</text>
+<rect x="445" y="200" width="210" height="109.5" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="445" y="200" width="210" height="54" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="550.0" y="222" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">«enumeration»</text>
+<text x="550.0" y="244" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">StatusLocacao</text>
+<text x="455" y="278.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ATIVA</text>
+<text x="455" y="300.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">FINALIZADA</text>
+<line x1="445" y1="57" x2="230" y2="57" stroke="#1f2937" stroke-width="1.8" marker-end="url(#aberta)"/>
+<text x="240" y="48" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1e3a8a">cliente</text>
+<text x="240" y="80" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" fill="#1f2937">1</text>
+<line x1="655" y1="57" x2="870" y2="57" stroke="#1f2937" stroke-width="1.8" marker-end="url(#aberta)"/>
+<text x="860" y="48" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="end" fill="#1e3a8a">veiculo</text>
+<text x="860" y="80" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1f2937">1</text>
+<line x1="550" y1="74" x2="550" y2="200" stroke="#1f2937" stroke-width="1.8" marker-end="url(#aberta)"/>
+<text x="560" y="185" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1e3a8a">status</text>
+<text x="540" y="185" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1f2937">1</text>
+<text x="337" y="115" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563" font-style="italic">navegável: Locacao → Cliente</text>
+<text x="762" y="115" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563" font-style="italic">navegável: Locacao → Veiculo</text>
+</svg>

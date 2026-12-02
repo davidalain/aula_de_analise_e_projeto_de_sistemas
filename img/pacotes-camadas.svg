@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="574" viewBox="0 0 1180 574">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="70" y="15" width="213.2" height="26" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.6"/>
+<text x="82" y="33" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">br.com.locadora.facade</text>
+<rect x="73" y="45" width="580" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="70" y="41" width="580" height="84" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="86" y="71.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">LocadoraFacade</text>
+<text x="86" y="91.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">(raiz de composição)</text>
+<text x="636" y="33" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="end" fill="#b45309" font-style="italic">casos de uso</text>
+<rect x="70" y="155" width="221.79999999999998" height="26" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.6"/>
+<text x="82" y="173" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">br.com.locadora.service</text>
+<rect x="73" y="185" width="580" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="70" y="181" width="580" height="84" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="86" y="211.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Service&lt;T&gt;</text>
+<text x="86" y="231.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ClienteService, VeiculoService, LocacaoService</text>
+<text x="636" y="173" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="end" fill="#b45309" font-style="italic">regras de negócio</text>
+<rect x="70" y="295" width="247.6" height="26" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.6"/>
+<text x="82" y="313" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">br.com.locadora.repository</text>
+<rect x="73" y="325" width="580" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="70" y="321" width="580" height="84" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="86" y="351.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Repository&lt;T&gt;</text>
+<text x="86" y="371.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ClienteRepository, VeiculoRepository, LocacaoRepository</text>
+<text x="636" y="313" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="end" fill="#b45309" font-style="italic">montagem dos objetos</text>
+<rect x="70" y="435" width="187.4" height="26" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.6"/>
+<text x="82" y="453" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">br.com.locadora.dao</text>
+<rect x="73" y="465" width="580" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="70" y="461" width="580" height="84" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="86" y="491.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">DAO&lt;T&gt;</text>
+<text x="86" y="511.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ClienteDao, VeiculoDao, LocacaoDao</text>
+<text x="636" y="453" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="end" fill="#b45309" font-style="italic">SQL explícito</text>
+<line x1="360.0" y1="125" x2="360.0" y2="155" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#aberta)"/>
+<text x="372.0" y="147" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#4b5563">«usa»</text>
+<line x1="360.0" y1="265" x2="360.0" y2="295" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#aberta)"/>
+<text x="372.0" y="287" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#4b5563">«usa»</text>
+<line x1="360.0" y1="405" x2="360.0" y2="435" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#aberta)"/>
+<text x="372.0" y="427" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#4b5563">«usa»</text>
+<path d="M70,90 H38 V510 H68" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#aberta_navy)"/>
+<line x1="38" y1="370" x2="68" y2="370" stroke="#1e40af" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#aberta_navy)"/>
+<text x="24" y="300.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1e40af" transform="rotate(-90 24 300.0)">«cria»</text>
+<rect x="790" y="15" width="187.4" height="26" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.6"/>
+<text x="802" y="33" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">br.com.locadora.dto</text>
+<rect x="793" y="45" width="370" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="790" y="41" width="370" height="84" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="806" y="71.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ClienteDTO, VeiculoDTO,</text>
+<text x="806" y="91.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">LocacaoDTO</text>
+<rect x="790" y="155" width="204.6" height="26" rx="0" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.6"/>
+<text x="802" y="173" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#4b5563">br.com.locadora.model</text>
+<rect x="793" y="185" width="370" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="790" y="181" width="370" height="84" rx="0" fill="#fff" stroke="#4b5563" stroke-width="1.8"/>
+<text x="806" y="211.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Cliente, Veiculo,</text>
+<text x="806" y="231.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Locacao, StatusLocacao</text>
+<rect x="790" y="295" width="239.0" height="26" rx="0" fill="#fdecea" stroke="#c62828" stroke-width="1.6"/>
+<text x="802" y="313" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#c62828">br.com.locadora.exception</text>
+<rect x="793" y="325" width="370" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="790" y="321" width="370" height="84" rx="0" fill="#fff" stroke="#c62828" stroke-width="1.8"/>
+<text x="806" y="351.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">RegraNegocioException,</text>
+<text x="806" y="371.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">DataAccessException</text>
+<rect x="790" y="435" width="196.0" height="26" rx="0" fill="#e0f2f1" stroke="#00897b" stroke-width="1.6"/>
+<text x="802" y="453" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#00897b">br.com.locadora.conn</text>
+<rect x="793" y="465" width="370" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="790" y="461" width="370" height="84" rx="0" fill="#fff" stroke="#00897b" stroke-width="1.8"/>
+<text x="806" y="491.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ConnectionFactory</text>
+<line x1="650" y1="85" x2="790" y2="85" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#aberta)"/>
+<text x="720.0" y="77" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563">«usa»</text>
+<line x1="650" y1="225" x2="790" y2="355" stroke="#c62828" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#aberta)"/>
+<rect x="687.6" y="261" width="64.9" height="19.6" rx="3" fill="#fff"/>
+<text x="720.0" y="275" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#c62828">«lança»</text>
+<line x1="650" y1="485" x2="790" y2="375" stroke="#c62828" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#aberta)"/>
+<line x1="650" y1="515" x2="790" y2="515" stroke="#00897b" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#aberta)"/>
+<rect x="695.4" y="493" width="49.2" height="19.6" rx="3" fill="#fff"/>
+<text x="720.0" y="507" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#00897b">«usa»</text>
+<text x="975.0" y="283" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#4b5563" font-style="italic">usado por todas as camadas (setas omitidas)</text>
+</svg>

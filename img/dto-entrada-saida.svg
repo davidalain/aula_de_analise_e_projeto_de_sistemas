@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="360" viewBox="0 0 1160 360">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="40" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1e3a8a">Entrada</text>
+<rect x="33" y="62" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="30" y="58" width="160" height="64" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="110.0" y="87.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#b45309">Aplicacao</text>
+<text x="110.0" y="105.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">consumidor</text>
+<rect x="278" y="62" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="275" y="58" width="160" height="64" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="355.0" y="87.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocadoraFacade</text>
+<text x="355.0" y="105.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">converte DTO → entidade</text>
+<rect x="523" y="62" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="520" y="58" width="160" height="64" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="600.0" y="87.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e3a8a">ClienteService</text>
+<text x="600.0" y="105.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">valida as regras</text>
+<rect x="768" y="62" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="765" y="58" width="160" height="64" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="845.0" y="87.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Repository / DAO</text>
+<text x="845.0" y="105.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">grava (SQL)</text>
+<path d="M1005,63 V119 A75.0,9 0 0 0 1155,119 V63" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.6"/>
+<ellipse cx="1080.0" cy="63" rx="75.0" ry="9" fill="#fff" stroke="#4b5563" stroke-width="1.6"/>
+<text x="1080.0" y="100.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="middle" fill="#1f2937"></text>
+<text x="1080.0" y="101.5" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">BD</text>
+<line x1="192" y1="90.0" x2="271" y2="90.0" stroke="#b45309" stroke-width="2.2" marker-end="url(#aberta_amb)"/>
+<rect x="186.8" y="67.0" width="89.3" height="18.2" rx="3" fill="#fff"/>
+<text x="231.5" y="80.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#b45309">ClienteDTO</text>
+<line x1="437" y1="90.0" x2="516" y2="90.0" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#aberta_navy)"/>
+<rect x="443.7" y="67.0" width="65.5" height="18.2" rx="3" fill="#fff"/>
+<text x="476.5" y="80.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Cliente</text>
+<line x1="682" y1="90.0" x2="761" y2="90.0" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#aberta_navy)"/>
+<rect x="688.7" y="67.0" width="65.5" height="18.2" rx="3" fill="#fff"/>
+<text x="721.5" y="80.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Cliente</text>
+<line x1="927" y1="90.0" x2="1003" y2="90.0" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#aberta_navy)"/>
+<rect x="936.2" y="67.0" width="57.6" height="18.2" rx="3" fill="#fff"/>
+<text x="965.0" y="80.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e3a8a">INSERT</text>
+<text x="40" y="218" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1e3a8a">Saída</text>
+<rect x="33" y="240" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="30" y="236" width="160" height="64" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="110.0" y="265.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#b45309">Aplicacao</text>
+<text x="110.0" y="283.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">consumidor</text>
+<rect x="278" y="240" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="275" y="236" width="160" height="64" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="355.0" y="265.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocadoraFacade</text>
+<text x="355.0" y="283.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">paraDto(locacao)</text>
+<rect x="523" y="240" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="520" y="236" width="160" height="64" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="600.0" y="265.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocacaoService</text>
+<text x="600.0" y="283.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">regras do caso de uso</text>
+<rect x="768" y="240" width="160" height="64" rx="10" fill="#000" opacity="0.07"/>
+<rect x="765" y="236" width="160" height="64" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="845.0" y="265.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Repository / DAO</text>
+<text x="845.0" y="283.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">lê e monta</text>
+<path d="M1005,241 V297 A75.0,9 0 0 0 1155,297 V241" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.6"/>
+<ellipse cx="1080.0" cy="241" rx="75.0" ry="9" fill="#fff" stroke="#4b5563" stroke-width="1.6"/>
+<text x="1080.0" y="278.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="middle" fill="#1f2937"></text>
+<text x="1080.0" y="279.5" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">BD</text>
+<line x1="271" y1="268.0" x2="192" y2="268.0" stroke="#b45309" stroke-width="2.2" marker-end="url(#aberta_amb)"/>
+<rect x="186.8" y="245.0" width="89.3" height="18.2" rx="3" fill="#fff"/>
+<text x="231.5" y="258.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#b45309">LocacaoDTO</text>
+<line x1="516" y1="268.0" x2="437" y2="268.0" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#aberta_navy)"/>
+<rect x="443.7" y="245.0" width="65.5" height="18.2" rx="3" fill="#fff"/>
+<text x="476.5" y="258.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Locacao</text>
+<line x1="761" y1="268.0" x2="682" y2="268.0" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#aberta_navy)"/>
+<rect x="688.7" y="245.0" width="65.5" height="18.2" rx="3" fill="#fff"/>
+<text x="721.5" y="258.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Locacao</text>
+<line x1="1003" y1="268.0" x2="927" y2="268.0" stroke="#1e3a8a" stroke-width="2.2" marker-end="url(#aberta_navy)"/>
+<rect x="936.2" y="245.0" width="57.6" height="18.2" rx="3" fill="#fff"/>
+<text x="965.0" y="258.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e3a8a">SELECT</text>
+<rect x="40" y="330" width="16" height="12" rx="0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="64" y="341" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">DTO: cruza a fronteira do sistema</text>
+<rect x="380" y="330" width="16" height="12" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="404" y="341" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">entidade: circula só dentro das camadas</text>
+</svg>

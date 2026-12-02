@@ -1,0 +1,14 @@
+# Saída de compilação do Maven
+target/
+
+# Configurações da IDE
+.idea/
+*.iml
+.vscode/
+
+# Pacote do projeto (o código já está em locadora-veiculos/)
+locadora-veiculos.zip
+
+# Banco H2 em arquivo, se gerado
+*.mv.db
+*.trace.db

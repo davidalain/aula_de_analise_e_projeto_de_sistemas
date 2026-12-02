@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="360" viewBox="0 0 1160 360">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="0" y="0" width="1160" height="40" rx="0" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="20" y="27" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#fff">Notação</text>
+<text x="505" y="27" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#fff">Pergunta-chave</text>
+<text x="830" y="27" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#fff">Em Java</text>
+<text x="20" y="66" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1e3a8a">Agregação</text>
+<rect x="20" y="111.0" width="140" height="30" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="90" y="131.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f2937">Turma</text>
+<rect x="330" y="111.0" width="140" height="30" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="400" y="131.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f2937">Aluno</text>
+<line x1="186" y1="126.0" x2="330" y2="126.0" stroke="#1f2937" stroke-width="1.7"/>
+<polygon points="160,126.0 173,119.0 186,126.0 173,133.0" fill="#fff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="324" y="119.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#1f2937">*</text>
+<text x="505" y="93.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">B é parte de A, mas existe</text>
+<text x="505" y="115.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">sozinho?</text>
+<text x="505" y="137.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">O aluno continua existindo</text>
+<text x="505" y="159.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">sem a turma.</text>
+<rect x="830" y="49" width="318" height="142" rx="6" fill="#f6f8fa" stroke="#d1d5db" stroke-width="1"/>
+<text x="840" y="80.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#d73a49">class</tspan><tspan fill="#24292e"> </tspan><tspan fill="#6f42c1">Turma</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">{</tspan></text>
+<text x="840" y="98.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">    </tspan><tspan fill="#d73a49">private</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">List</tspan><tspan fill="#24292e">&lt;</tspan><tspan fill="#24292e">Aluno</tspan><tspan fill="#24292e">&gt;</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">alunos</tspan><tspan fill="#24292e">;</tspan></text>
+<text x="840" y="116.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">    </tspan><tspan fill="#d73a49">void</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">matricular</tspan><tspan fill="#24292e">(</tspan><tspan fill="#24292e">Aluno</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">a</tspan><tspan fill="#24292e">)</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">{</tspan></text>
+<text x="840" y="134.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">        </tspan><tspan fill="#24292e">alunos</tspan><tspan fill="#24292e">.</tspan><tspan fill="#24292e">add</tspan><tspan fill="#24292e">(</tspan><tspan fill="#24292e">a</tspan><tspan fill="#24292e">);</tspan><tspan fill="#24292e"> </tspan><tspan fill="#6a737d" font-style="italic">// vem de fora</tspan></text>
+<text x="840" y="152.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">    </tspan><tspan fill="#24292e">}</tspan></text>
+<text x="840" y="170.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">}</tspan></text>
+<rect x="0" y="200" width="1160" height="160" rx="0" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="0"/>
+<text x="20" y="226" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1e3a8a">Composição</text>
+<rect x="20" y="271.0" width="140" height="30" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="90" y="291.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f2937">Pedido</text>
+<rect x="330" y="271.0" width="140" height="30" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="400" y="291.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1f2937">ItemPedido</text>
+<line x1="186" y1="286.0" x2="330" y2="286.0" stroke="#1f2937" stroke-width="1.7"/>
+<polygon points="160,286.0 173,279.0 186,286.0 173,293.0" fill="#1f2937" stroke="#1f2937" stroke-width="1.6"/>
+<text x="324" y="279.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="end" fill="#1f2937">*</text>
+<text x="190" y="279.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#1f2937">1</text>
+<text x="505" y="264.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">B nasce e morre com A?</text>
+<text x="505" y="286.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">Sem pedido, não há item:</text>
+<text x="505" y="308.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">o todo cria e destrói a parte.</text>
+<rect x="830" y="209" width="318" height="142" rx="6" fill="#f6f8fa" stroke="#d1d5db" stroke-width="1"/>
+<text x="840" y="231.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#d73a49">class</tspan><tspan fill="#24292e"> </tspan><tspan fill="#6f42c1">Pedido</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">{</tspan></text>
+<text x="840" y="249.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">    </tspan><tspan fill="#d73a49">private</tspan><tspan fill="#24292e"> </tspan><tspan fill="#d73a49">final</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">List</tspan><tspan fill="#24292e">&lt;</tspan><tspan fill="#24292e">ItemPedido</tspan><tspan fill="#24292e">&gt;</tspan></text>
+<text x="840" y="267.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">        </tspan><tspan fill="#24292e">itens</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">=</tspan><tspan fill="#24292e"> </tspan><tspan fill="#d73a49">new</tspan><tspan fill="#24292e"> </tspan><tspan fill="#6f42c1">ArrayList</tspan><tspan fill="#24292e">&lt;&gt;();</tspan></text>
+<text x="840" y="285.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">    </tspan><tspan fill="#d73a49">void</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">adicionar</tspan><tspan fill="#24292e">(</tspan><tspan fill="#24292e">Produto</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">p</tspan><tspan fill="#24292e">)</tspan><tspan fill="#24292e"> </tspan><tspan fill="#24292e">{</tspan></text>
+<text x="840" y="303.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">        </tspan><tspan fill="#24292e">itens</tspan><tspan fill="#24292e">.</tspan><tspan fill="#24292e">add</tspan><tspan fill="#24292e">(</tspan><tspan fill="#d73a49">new</tspan><tspan fill="#24292e"> </tspan><tspan fill="#6f42c1">ItemPedido</tspan><tspan fill="#24292e">(</tspan><tspan fill="#24292e">p</tspan><tspan fill="#24292e">));</tspan></text>
+<text x="840" y="321.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">    </tspan><tspan fill="#24292e">}</tspan></text>
+<text x="840" y="339.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" xml:space="preserve"><tspan fill="#24292e">}</tspan></text>
+</svg>

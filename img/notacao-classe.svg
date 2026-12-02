@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="345" viewBox="0 0 1160 345">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="63" y="34" width="520" height="243.6" rx="0" fill="#000" opacity="0.07"/>
+<rect x="60" y="30" width="520" height="243.6" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="60" y="30" width="520" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="320.0" y="54" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Locacao</text>
+<text x="70" y="89.72" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">- id: Long</text>
+<text x="70" y="112.92" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">- dataInicio: LocalDate</text>
+<text x="70" y="136.12" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">- dataDevolucao: LocalDate [0..1]</text>
+<text x="70" y="159.32" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">- status: StatusLocacao = ATIVA</text>
+<text x="70" y="182.51999999999998" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">- /diarias: long {readOnly}</text>
+<line x1="60" y1="192.0" x2="580" y2="192.0" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="70" y="217.72" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">+ Locacao(cliente: Cliente, veiculo: Veiculo)</text>
+<text x="70" y="240.92000000000002" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">+ isAtiva(): boolean</text>
+<text x="70" y="264.12" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">+ devolver(data: LocalDate): void</text>
+<circle cx="584" cy="49" r="4" fill="#b45309"/>
+<line x1="588" y1="49" x2="640" y2="49" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="54" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">QUEM É: substantivo no singular, em negrito</text>
+<circle cx="584" cy="84.72" r="4" fill="#b45309"/>
+<line x1="588" y1="84.72" x2="640" y2="84.72" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="89.72" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">O QUE SABE: visibilidade nome: Tipo</text>
+<circle cx="584" cy="131.12" r="4" fill="#b45309"/>
+<line x1="588" y1="131.12" x2="640" y2="131.12" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="136.12" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">[0..1] = pode ficar vazio (null em Java)</text>
+<circle cx="584" cy="154.32" r="4" fill="#b45309"/>
+<line x1="588" y1="154.32" x2="640" y2="154.32" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="159.32" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">= ATIVA → valor inicial do atributo</text>
+<circle cx="584" cy="177.51999999999998" r="4" fill="#b45309"/>
+<line x1="588" y1="177.51999999999998" x2="640" y2="177.51999999999998" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="182.51999999999998" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">/ = derivado: calculado, não guardado</text>
+<circle cx="584" cy="212.72" r="4" fill="#b45309"/>
+<line x1="588" y1="212.72" x2="640" y2="212.72" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="217.72" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">construtor: mesmo nome da classe</text>
+<circle cx="584" cy="235.92000000000002" r="4" fill="#b45309"/>
+<line x1="588" y1="235.92000000000002" x2="640" y2="235.92000000000002" stroke="#b45309" stroke-width="1.2"/>
+<text x="650" y="240.92000000000002" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#1f2937">O QUE FAZ: nome(param: Tipo): Retorno</text>
+<text x="650" y="303.6" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#4b5563" font-style="italic">leia de cima para baixo: quem é → o que sabe → o que faz</text>
+<text x="60" y="303.6" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#4b5563" font-style="italic">exemplo didático (diarias e devolver não existem em Locacao)</text>
+</svg>

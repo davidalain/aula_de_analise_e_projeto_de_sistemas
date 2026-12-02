@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="0" y="0" width="1160" height="40" rx="0" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="20" y="27" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#fff">Notação</text>
+<text x="520" y="27" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#fff">Pergunta-chave</text>
+<text x="860" y="27" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start" fill="#fff">No código / dica</text>
+<text x="20" y="60" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">Associação</text>
+<circle cx="70" cy="77" r="8" fill="#fff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="70" y1="85" x2="70" y2="109" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="55" y1="94" x2="85" y2="94" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="70" y1="109" x2="58" y2="127" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="70" y1="109" x2="82" y2="127" stroke="#1f2937" stroke-width="1.8"/>
+<text x="70" y="141" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1f2937">Atendente</text>
+<line x1="95" y1="97" x2="300" y2="97" stroke="#1f2937" stroke-width="1.7"/>
+<ellipse cx="385" cy="97" rx="85" ry="22" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.7"/>
+<text x="385" y="101.55" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937">Alugar veículo</text>
+<text x="520" y="90" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Este ator usa este caso de uso?</text>
+<text x="520" y="111" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">linha simples, sem seta</text>
+<text x="860" y="90" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">o ator chama um método</text>
+<text x="860" y="110" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">da LocadoraFacade</text>
+<rect x="0" y="144" width="1160" height="104" rx="0" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="0"/>
+<text x="20" y="164" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">«include»</text>
+<ellipse cx="95" cy="204.0" rx="78" ry="22" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.7"/>
+<text x="95" y="208.55" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937">Alugar veículo</text>
+<ellipse cx="385" cy="204.0" rx="85" ry="22" fill="#fef3c7" stroke="#b45309" stroke-width="1.7"/>
+<text x="385" y="208.55" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937">Calcular valor</text>
+<line x1="173" y1="204.0" x2="298" y2="204.0" stroke="#b45309" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#aberta_amb)"/>
+<rect x="198.2" y="183.0" width="75.5" height="18.2" rx="3" fill="#f3f4f6"/>
+<text x="236" y="196.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#b45309">«include»</text>
+<text x="520" y="194" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Acontece SEMPRE dentro do outro?</text>
+<text x="520" y="215" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">a seta aponta para o incluído</text>
+<text x="860" y="194" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">chamada direta,</text>
+<text x="860" y="214" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">sem if</text>
+<text x="20" y="268" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">«extend»</text>
+<ellipse cx="95" cy="308.0" rx="78" ry="22" fill="#fef3c7" stroke="#b45309" stroke-width="1.7"/>
+<text x="95" y="312.55" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937">Cobrar multa</text>
+<ellipse cx="385" cy="308.0" rx="85" ry="22" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.7"/>
+<text x="385" y="312.55" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937">Devolver veículo</text>
+<line x1="173" y1="308.0" x2="298" y2="308.0" stroke="#b45309" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#aberta_amb)"/>
+<rect x="201.9" y="287.0" width="68.2" height="18.2" rx="3" fill="#fff"/>
+<text x="236" y="300.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#b45309">«extend»</text>
+<text x="520" y="298" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Acontece SÓ às vezes, sob condição?</text>
+<text x="520" y="319" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">a seta aponta para o caso BASE</text>
+<text x="860" y="298" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">chamada dentro de um if</text>
+<text x="860" y="318" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">(ponto de extensão)</text>
+<rect x="0" y="352" width="1160" height="104" rx="0" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="0"/>
+<text x="20" y="372" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">Generalização de atores</text>
+<circle cx="95" cy="389" r="8" fill="#fff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="95" y1="397" x2="95" y2="421" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="80" y1="406" x2="110" y2="406" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="95" y1="421" x2="83" y2="439" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="95" y1="421" x2="107" y2="439" stroke="#1f2937" stroke-width="1.8"/>
+<text x="95" y="453" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1f2937">Gerente</text>
+<circle cx="385" cy="389" r="8" fill="#fff" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="385" y1="397" x2="385" y2="421" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="370" y1="406" x2="400" y2="406" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="385" y1="421" x2="373" y2="439" stroke="#1f2937" stroke-width="1.8"/>
+<line x1="385" y1="421" x2="397" y2="439" stroke="#1f2937" stroke-width="1.8"/>
+<text x="385" y="453" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1f2937">Atendente</text>
+<line x1="118" y1="409" x2="362" y2="409" stroke="#1f2937" stroke-width="1.7" marker-end="url(#triangulo)"/>
+<text x="520" y="402" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Um ator é tipo especial do outro?</text>
+<text x="520" y="423" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">o filho herda os casos do pai</text>
+<text x="860" y="402" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">ex.: Gerente herda os</text>
+<text x="860" y="422" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">casos de uso do Atendente</text>
+<text x="20" y="476" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">Generalização de casos</text>
+<ellipse cx="95" cy="516.0" rx="78" ry="22" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.7"/>
+<text x="95" y="520.55" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937">Pagar com Pix</text>
+<ellipse cx="385" cy="516.0" rx="85" ry="22" fill="#e0e7ff" stroke="#1e40af" stroke-width="1.7"/>
+<text x="385" y="520.55" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f2937">Pagar locação</text>
+<line x1="173" y1="516.0" x2="298" y2="516.0" stroke="#1f2937" stroke-width="1.7" marker-end="url(#triangulo)"/>
+<text x="520" y="506" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Um caso é versão especial do outro?</text>
+<text x="520" y="527" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">o triângulo fica no caso geral</text>
+<text x="860" y="506" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">ex.: Pagar com Pix é um</text>
+<text x="860" y="526" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">tipo de Pagar locação</text>
+</svg>

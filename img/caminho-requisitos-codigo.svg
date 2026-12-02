@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="340" viewBox="0 0 1130 340">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.6"/></marker>
+  <marker id="aberta_amber" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.8"/></marker>
+  <marker id="aberta_verm" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b91c1c" stroke-width="1.8"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="220" height="86" rx="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="130" y="56" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">Documento de</text>
+<text x="130" y="83" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">requisitos</text>
+<text x="130" y="140" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45309">O QUÊ e REGRAS</text>
+<rect x="20" y="156" width="220" height="108" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="130" y="210" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">RF, RN, RNF</text>
+<line x1="248" y1="63" x2="302" y2="63" stroke="#f59e0b" stroke-width="5" marker-end="url(#grossa)"/>
+<rect x="310" y="20" width="220" height="86" rx="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="420" y="56" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">Diagrama de</text>
+<text x="420" y="83" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">casos de uso</text>
+<text x="420" y="140" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45309">QUEM faz O QUÊ</text>
+<rect x="310" y="156" width="220" height="108" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="420" y="198" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">Ator, caso de uso</text>
+<text x="420" y="222" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">«include», «extend»</text>
+<line x1="538" y1="63" x2="592" y2="63" stroke="#f59e0b" stroke-width="5" marker-end="url(#grossa)"/>
+<rect x="600" y="20" width="220" height="86" rx="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="710" y="56" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">Diagrama de</text>
+<text x="710" y="83" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">classes</text>
+<text x="710" y="140" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45309">COMO se organiza</text>
+<rect x="600" y="156" width="220" height="108" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="710" y="186" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">Classe, atributo,</text>
+<text x="710" y="210" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">método, associação,</text>
+<text x="710" y="234" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">herança, pacote</text>
+<line x1="828" y1="63" x2="882" y2="63" stroke="#f59e0b" stroke-width="5" marker-end="url(#grossa)"/>
+<rect x="890" y="20" width="220" height="86" rx="12" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="1000" y="56" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">Código</text>
+<text x="1000" y="83" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#ffffff">+ testes</text>
+<text x="1000" y="140" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45309">COMO funciona</text>
+<rect x="890" y="156" width="220" height="108" rx="10" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="1000" y="186" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">Classes Java,</text>
+<text x="1000" y="210" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">métodos, SQL,</text>
+<text x="1000" y="234" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#1f2937">testes JUnit</text>
+<path d="M130,282 V310 H1000 V282" fill="none" stroke="#1e3a8a" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#aberta)"/>
+<line x1="130" y1="290" x2="130" y2="280" stroke="#1e3a8a" stroke-width="2" marker-end="url(#aberta)"/>
+<rect x="350.4" y="316" width="429.1" height="21.6" fill="#fff"/>
+<text x="565" y="332" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e3a8a">rastreabilidade: ida e volta entre os artefatos</text>
+</svg>

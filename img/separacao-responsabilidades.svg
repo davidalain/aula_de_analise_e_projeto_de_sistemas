@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="450" viewBox="0 0 1160 450">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="123" y="18" width="340" height="70" rx="10" fill="#000" opacity="0.07"/>
+<rect x="120" y="14" width="340" height="70" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="290.0" y="46.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocadoraFacade</text>
+<text x="290.0" y="66.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563">Facade</text>
+<path d="M560,28 Q560,14 574,14 H1106 Q1120,14 1120,28 V70 Q1120,84 1106,84 H574 Q560,84 560,70 V60 L534,49 L560,38 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="840.0" y="56" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="italic">“Qual operação o atendente solicitou?”</text>
+<rect x="123" y="126" width="340" height="70" rx="10" fill="#000" opacity="0.07"/>
+<rect x="120" y="122" width="340" height="70" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="290.0" y="154.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocacaoService</text>
+<text x="290.0" y="174.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563">Service</text>
+<line x1="290" y1="86" x2="290" y2="120" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<path d="M560,136 Q560,122 574,122 H1106 Q1120,122 1120,136 V178 Q1120,192 1106,192 H574 Q560,192 560,178 V168 L534,157 L560,146 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="840.0" y="164" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="italic">“A locação é válida? Qual é o valor?”</text>
+<rect x="123" y="234" width="340" height="70" rx="10" fill="#000" opacity="0.07"/>
+<rect x="120" y="230" width="340" height="70" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="290.0" y="262.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocacaoRepository</text>
+<text x="290.0" y="282.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563">Repository</text>
+<line x1="290" y1="194" x2="290" y2="228" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<path d="M560,244 Q560,230 574,230 H1106 Q1120,230 1120,244 V286 Q1120,300 1106,300 H574 Q560,300 560,286 V276 L534,265 L560,254 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="840.0" y="272" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="italic">“Como obter e montar a locação completa?”</text>
+<rect x="123" y="342" width="340" height="70" rx="10" fill="#000" opacity="0.07"/>
+<rect x="120" y="338" width="340" height="70" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="290.0" y="370.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocacaoDao</text>
+<text x="290.0" y="390.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#4b5563">DAO</text>
+<line x1="290" y1="302" x2="290" y2="336" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<path d="M560,352 Q560,338 574,338 H1106 Q1120,338 1120,352 V394 Q1120,408 1106,408 H574 Q560,408 560,394 V384 L534,373 L560,362 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<text x="840.0" y="380" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" text-anchor="middle" fill="#1f2937" font-style="italic">“Qual SQL executa a operação?”</text>
+</svg>

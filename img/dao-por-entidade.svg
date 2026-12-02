@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="470" viewBox="0 0 1160 470">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="403" y="22" width="360" height="174.75" rx="0" fill="#000" opacity="0.07"/>
+<rect x="400" y="18" width="360" height="174.75" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="400" y="18" width="360" height="54" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="580.0" y="40" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">«interface»</text>
+<text x="580.0" y="62" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">DAO&lt;T&gt;</text>
+<text x="410" y="96.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ inserir(entidade: T): void</text>
+<text x="410" y="118.23750000000001" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ buscarPorId(id: Long): Optional&lt;T&gt;</text>
+<text x="410" y="139.9875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ listarTodos(): List&lt;T&gt;</text>
+<text x="410" y="161.7375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ atualizar(entidade: T): boolean</text>
+<text x="410" y="183.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ remover(id: Long): boolean</text>
+<rect x="726" y="6" width="44" height="26" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="748" y="24" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">T</text>
+<rect x="43" y="266.75" width="320" height="89.5" rx="0" fill="#000" opacity="0.07"/>
+<rect x="40" y="262.75" width="320" height="89.5" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="40" y="262.75" width="320" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="200.0" y="286.75" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">ClienteDao</text>
+<text x="50" y="321.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ buscarPorCpf(cpf)</text>
+<text x="50" y="342.9875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ buscarPorNome(trecho)</text>
+<line x1="200" y1="262.75" x2="447.0" y2="192.75" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#triangulo)"/>
+<rect x="247.1" y="219.75" width="152.7" height="18.2" rx="3" fill="#fff"/>
+<text x="323.5" y="232.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1e3a8a">«bind» T → Cliente</text>
+<path d="M140,397.25 V435.25 A60.0,9 0 0 0 260,435.25 V397.25" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.6"/>
+<ellipse cx="200.0" cy="397.25" rx="60.0" ry="9" fill="#fff" stroke="#4b5563" stroke-width="1.6"/>
+<text x="200.0" y="425.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">cliente</text>
+<line x1="200" y1="352.25" x2="200" y2="386.25" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#aberta)"/>
+<text x="210" y="376.25" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#4b5563">SQL</text>
+<rect x="423" y="266.75" width="320" height="67.75" rx="0" fill="#000" opacity="0.07"/>
+<rect x="420" y="262.75" width="320" height="67.75" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="420" y="262.75" width="320" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="580.0" y="286.75" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">VeiculoDao</text>
+<text x="430" y="321.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ buscarPorPlaca(placa)</text>
+<line x1="580" y1="262.75" x2="580.0" y2="192.75" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#triangulo)"/>
+<rect x="503.6" y="219.75" width="152.7" height="18.2" rx="3" fill="#fff"/>
+<text x="580.0" y="232.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1e3a8a">«bind» T → Veiculo</text>
+<path d="M520,375.5 V413.5 A60.0,9 0 0 0 640,413.5 V375.5" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.6"/>
+<ellipse cx="580.0" cy="375.5" rx="60.0" ry="9" fill="#fff" stroke="#4b5563" stroke-width="1.6"/>
+<text x="580.0" y="403.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">veiculo</text>
+<line x1="580" y1="330.5" x2="580" y2="364.5" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#aberta)"/>
+<text x="590" y="354.5" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#4b5563">SQL</text>
+<rect x="803" y="266.75" width="320" height="89.5" rx="0" fill="#000" opacity="0.07"/>
+<rect x="800" y="262.75" width="320" height="89.5" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="800" y="262.75" width="320" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="960.0" y="286.75" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">LocacaoDao</text>
+<text x="810" y="321.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ listarPorCliente(clienteId)</text>
+<text x="810" y="342.9875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ contarAtivasDoVeiculo(...)</text>
+<line x1="960" y1="262.75" x2="713.0" y2="192.75" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="8 6" marker-end="url(#triangulo)"/>
+<rect x="760.1" y="219.75" width="152.7" height="18.2" rx="3" fill="#fff"/>
+<text x="836.5" y="232.75" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1e3a8a">«bind» T → Locacao</text>
+<path d="M900,397.25 V435.25 A60.0,9 0 0 0 1020,435.25 V397.25" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.6"/>
+<ellipse cx="960.0" cy="397.25" rx="60.0" ry="9" fill="#fff" stroke="#4b5563" stroke-width="1.6"/>
+<text x="960.0" y="425.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">locacao</text>
+<line x1="960" y1="352.25" x2="960" y2="386.25" stroke="#1f2937" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#aberta)"/>
+<text x="970" y="376.25" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#4b5563">SQL</text>
+</svg>

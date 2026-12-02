@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="528" viewBox="0 0 1160 528">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="288.0" y="16" width="330" height="50" rx="10" fill="#000" opacity="0.07"/>
+<rect x="285.0" y="12" width="330" height="50" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="450.0" y="42.95" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Aplicacao</text>
+<rect x="288.0" y="88" width="330" height="50" rx="10" fill="#000" opacity="0.07"/>
+<rect x="285.0" y="84" width="330" height="50" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="450.0" y="114.95" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1e3a8a">LocadoraFacade</text>
+<rect x="639.0" y="90" width="210" height="38" rx="19" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="744.0" y="108" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#b45309">Facade</text>
+<text x="744.0" y="124" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4b5563">GoF · estrutural</text>
+<line x1="615.0" y1="109.0" x2="637.0" y2="109.0" stroke="#b45309" stroke-width="1.4"/>
+<rect x="288.0" y="160" width="330" height="50" rx="10" fill="#000" opacity="0.07"/>
+<rect x="285.0" y="156" width="330" height="50" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="450.0" y="186.95" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Services</text>
+<rect x="639.0" y="162" width="210" height="38" rx="19" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="744.0" y="180" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#b45309">Service Layer</text>
+<text x="744.0" y="196" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4b5563">Fowler · PoEAA</text>
+<line x1="615.0" y1="181.0" x2="637.0" y2="181.0" stroke="#b45309" stroke-width="1.4"/>
+<rect x="288.0" y="232" width="330" height="50" rx="10" fill="#000" opacity="0.07"/>
+<rect x="285.0" y="228" width="330" height="50" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="450.0" y="258.95" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Repositories</text>
+<rect x="639.0" y="234" width="210" height="38" rx="19" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="744.0" y="252" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#b45309">Repository</text>
+<text x="744.0" y="268" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4b5563">Fowler · Evans (DDD)</text>
+<line x1="615.0" y1="253.0" x2="637.0" y2="253.0" stroke="#b45309" stroke-width="1.4"/>
+<rect x="288.0" y="304" width="330" height="50" rx="10" fill="#000" opacity="0.07"/>
+<rect x="285.0" y="300" width="330" height="50" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="450.0" y="330.95" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1e3a8a">DAOs</text>
+<rect x="639.0" y="306" width="210" height="38" rx="19" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="744.0" y="324" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#b45309">DAO</text>
+<text x="744.0" y="340" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4b5563">Core J2EE Patterns</text>
+<line x1="615.0" y1="325.0" x2="637.0" y2="325.0" stroke="#b45309" stroke-width="1.4"/>
+<rect x="288.0" y="376" width="330" height="50" rx="10" fill="#000" opacity="0.07"/>
+<rect x="285.0" y="372" width="330" height="50" rx="10" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="2"/>
+<text x="450.0" y="402.95" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1e3a8a">ConnectionFactory</text>
+<rect x="639.0" y="378" width="210" height="38" rx="19" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="744.0" y="396" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#b45309">fábrica simples</text>
+<text x="744.0" y="412" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4b5563">não é Factory Method</text>
+<line x1="615.0" y1="397.0" x2="637.0" y2="397.0" stroke="#b45309" stroke-width="1.4"/>
+<line x1="450" y1="62" x2="450" y2="82" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<line x1="450" y1="134" x2="450" y2="154" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<line x1="450" y1="206" x2="450" y2="226" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<line x1="450" y1="278" x2="450" y2="298" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<line x1="450" y1="350" x2="450" y2="370" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<path d="M370,455 V499 A80.0,9 0 0 0 530,499 V455" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.6"/>
+<ellipse cx="450.0" cy="455" rx="80.0" ry="9" fill="#fff" stroke="#4b5563" stroke-width="1.6"/>
+<text x="450.0" y="486.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="middle" fill="#1f2937"></text>
+<text x="450.0" y="487.5" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2937">BD</text>
+<line x1="450" y1="422" x2="450" y2="444" stroke="#1f2937" stroke-width="2" marker-end="url(#aberta)"/>
+<rect x="43" y="88" width="190" height="50" rx="10" fill="#000" opacity="0.07"/>
+<rect x="40" y="84" width="190" height="50" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="135.0" y="106.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#b45309">DTOs</text>
+<text x="135.0" y="124.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4b5563">DTO · Fowler</text>
+<line x1="232" y1="109.0" x2="283.0" y2="109.0" stroke="#b45309" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#aberta_amb)" marker-start="url(#aberta_amb)"/>
+<path d="M935,162 H949 V344 H935" fill="none" stroke="#1e40af" stroke-width="2"/>
+<text x="959" y="230.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#1e40af">Injeção de</text>
+<text x="959" y="248.9" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#1e40af">dependência</text>
+<text x="959" y="267.8" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#1e40af">pelo construtor</text>
+<path d="M285.0,126 H245.0 V325.0 H283.0" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#aberta_navy)"/>
+<text x="233.0" y="228" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1e40af" transform="rotate(-90 233.0 228)">monta as camadas</text>
+</svg>

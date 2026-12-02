@@ -1,0 +1,173 @@
+<mxfile host="app.diagrams.net" agent="Claude" type="device">
+  <diagram id="casos-de-uso-locadora" name="Casos de Uso">
+    <mxGraphModel dx="1200" dy="1300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1380" pageHeight="1280" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="titulo" value="Diagrama de Casos de Uso — Sistema de Locadora de Veículos" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="280" y="20" width="760" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sistema" value="Sistema Locadora de Veículos" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=none;strokeColor=#000000;fontStyle=1;fontSize=14;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="280" y="70" width="760" height="1140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="g_cli" value="Gestão de Clientes" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;dashed=1;fillColor=none;strokeColor=#9673A6;fontColor=#9673A6;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="310" y="120" width="280" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="g_vei" value="Gestão de Veículos" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;dashed=1;fillColor=none;strokeColor=#9673A6;fontColor=#9673A6;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="310" y="430" width="280" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="g_loc" value="Gestão de Locações" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;dashed=1;fillColor=none;strokeColor=#9673A6;fontColor=#9673A6;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="310" y="740" width="280" height="420" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ator" value="Atendente" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="130" y="590" width="45" height="90" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc1" value="Cadastrar cliente" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="155" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" value="Atualizar cliente" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="220" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" value="Remover cliente" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="285" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" value="Consultar clientes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="350" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc5" value="Cadastrar veículo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="465" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" value="Atualizar veículo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="530" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" value="Remover veículo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="595" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" value="Consultar veículos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="660" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc9" value="Alugar veículo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="775" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" value="Atualizar locação" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="840" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" value="Devolver veículo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="905" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc12" value="Remover locação" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="970" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc13" value="Consultar locações" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1035" width="220" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="inc1" value="Validar dados do cliente&lt;br&gt;(CPF)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="740" y="185" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="inc2" value="Validar dados do veículo&lt;br&gt;(placa)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="740" y="495" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3" value="Validar dados da locação" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="740" y="725" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="inc4" value="Verificar disponibilidade&lt;br&gt;do veículo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="740" y="855" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="inc5" value="Calcular valor total&lt;br&gt;da locação" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="740" y="985" width="230" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a1" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a11" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a13" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;" edge="1" parent="1" source="ator" target="uc13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="i1" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc1" target="inc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc2" target="inc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc5" target="inc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc6" target="inc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i5" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc9" target="inc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i6" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc10" target="inc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i7" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc9" target="inc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i8" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc10" target="inc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i9" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc11" target="inc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i10" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc9" target="inc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i11" value="&amp;laquo;include&amp;raquo;" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;strokeColor=#B8860B;fontColor=#7F6000;" edge="1" parent="1" source="uc10" target="inc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legenda" value="&lt;b&gt;Legenda&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Ator&lt;/b&gt;: quem usa o sistema (fora da fronteira).&lt;br&gt;&lt;br&gt;&lt;b&gt;Retângulo&lt;/b&gt;: fronteira do sistema.&lt;br&gt;&lt;br&gt;&lt;b&gt;Linha cheia&lt;/b&gt;: associação — o ator executa o caso de uso.&lt;br&gt;&lt;br&gt;&lt;b&gt;- - -&amp;gt; «include»&lt;/b&gt;: comportamento obrigatório, sempre executado pelo caso de uso de origem.&lt;br&gt;&lt;br&gt;&lt;b&gt;Elipse amarela&lt;/b&gt;: caso de uso incluído (reutilizado por vários casos de uso)." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fillColor=#F5F5F5;strokeColor=#999999;spacing=8;fontSize=10;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="400" width="270" height="240" as="geometry" />
+        </mxCell>
+
+        <mxCell id="nota" value="&lt;b&gt;Regras de negócio&lt;/b&gt;&lt;br&gt;• CPF validado pelos dígitos verificadores e único por cliente.&lt;br&gt;• Placa no formato antigo (ABC1234) ou Mercosul (ABC1D23) e única por veículo.&lt;br&gt;• Um veículo com locação ATIVA não pode ser alugado novamente.&lt;br&gt;• Valor total = diárias × valor da diária (mínimo de 1 diária), calculado ao alugar, ao atualizar e ao devolver.&lt;br&gt;• &quot;Devolver veículo&quot; finaliza a locação, libera o veículo e recalcula o valor pela data efetiva.&lt;br&gt;• Locação FINALIZADA não pode ser alterada.&lt;br&gt;• Cliente ou veículo com locações não pode ser removido." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fillColor=#E1D5E7;strokeColor=#9673A6;spacing=8;fontSize=10;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="70" width="270" height="300" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

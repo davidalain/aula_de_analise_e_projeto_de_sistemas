@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="112" viewBox="0 0 1160 112">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="63" y="18" width="240" height="34" rx="0" fill="#000" opacity="0.07"/>
+<rect x="60" y="14" width="240" height="34" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="60" y="14" width="240" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="180.0" y="38" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Veiculo</text>
+<rect x="863" y="18" width="240" height="34" rx="0" fill="#000" opacity="0.07"/>
+<rect x="860" y="14" width="240" height="34" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="860" y="14" width="240" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="980.0" y="38" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Rastreador</text>
+<line x1="300" y1="31" x2="860" y2="31" stroke="#1f2937" stroke-width="1.9" marker-end="url(#aberta)"/>
+<text x="312" y="57" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1f2937">1</text>
+<text x="848" y="57" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="end" fill="#1f2937">1</text>
+<text x="848" y="22" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="end" fill="#1e3a8a">rastreador</text>
+<text x="580" y="96" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#4b5563" font-style="italic">cada Veiculo tem exatamente 1 Rastreador · cada Rastreador está em exatamente 1 Veiculo</text>
+<text x="1100" y="100" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#4b5563" font-style="italic">(exemplo hipotético)</text>
+</svg>

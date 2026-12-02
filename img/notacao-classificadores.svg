@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="470" viewBox="0 0 1160 470">
+<defs>
+  <marker id="aberta" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2937" stroke-width="1.7"/></marker>
+  <marker id="aberta_amb" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#b45309" stroke-width="1.9"/></marker>
+  <marker id="aberta_navy" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11" fill="none" stroke="#1e3a8a" stroke-width="1.9"/></marker>
+  <marker id="cheia" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#1f2937" stroke="#1f2937" stroke-width="1"/></marker>
+  <marker id="grossa" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L11,6 L1,11 Z" fill="#f59e0b" stroke="#f59e0b"/></marker>
+  <marker id="triangulo" viewBox="0 0 18 18" refX="17" refY="9" markerWidth="18" markerHeight="18" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1,1 L17,9 L1,17 Z" fill="#fff" stroke="#1f2937" stroke-width="1.6"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="150" y="232" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#b45309">abstract class Pessoa</text>
+<text x="440" y="232" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#b45309">interface Service&lt;T&gt;</text>
+<text x="730" y="232" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#b45309">enum StatusLocacao</text>
+<text x="1010" y="232" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#b45309">class Repository&lt;T&gt;</text>
+<text x="150" y="28" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Classe abstrata</text>
+<text x="150" y="50" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#4b5563">não pode ser instanciada: itálico</text>
+<text x="440" y="28" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Interface</text>
+<text x="440" y="50" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#4b5563">só o contrato: «interface»</text>
+<text x="730" y="28" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Enumeração</text>
+<text x="730" y="50" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#4b5563">valores fixos: «enumeration»</text>
+<text x="1010" y="28" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Classe genérica</text>
+<text x="1010" y="50" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#4b5563">tipo como parâmetro: caixa T</text>
+<rect x="23" y="84" width="260" height="121.5" rx="0" fill="#000" opacity="0.07"/>
+<rect x="20" y="80" width="260" height="121.5" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="20" y="80" width="260" height="54" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="150.0" y="102" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">{abstract}</text>
+<text x="150.0" y="124" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937" font-style="italic">Pessoa</text>
+<text x="30" y="158.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937"># nome: String</text>
+<line x1="20" y1="167.75" x2="280" y2="167.75" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="30" y="192.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937" font-style="italic">+ documento(): String</text>
+<rect x="313" y="84" width="260" height="109.5" rx="0" fill="#000" opacity="0.07"/>
+<rect x="310" y="80" width="260" height="109.5" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="310" y="80" width="260" height="54" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="440.0" y="102" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">«interface»</text>
+<text x="440.0" y="124" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Service&lt;T&gt;</text>
+<text x="320" y="158.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ inserir(e: T): T</text>
+<text x="320" y="180.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ remover(id: Long)</text>
+<rect x="603" y="84" width="250" height="109.5" rx="0" fill="#000" opacity="0.07"/>
+<rect x="600" y="80" width="250" height="109.5" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="600" y="80" width="250" height="54" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="725.0" y="102" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">«enumeration»</text>
+<text x="725.0" y="124" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">StatusLocacao</text>
+<text x="610" y="158.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ATIVA</text>
+<text x="610" y="180.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">FINALIZADA</text>
+<rect x="883" y="84" width="260" height="67.75" rx="0" fill="#000" opacity="0.07"/>
+<rect x="880" y="80" width="260" height="67.75" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="880" y="80" width="260" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="1010.0" y="104" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">Repository</text>
+<text x="890" y="138.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ inserir(e: T): T</text>
+<rect x="1106" y="68" width="44" height="26" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="1128" y="86" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">T</text>
+<text x="20" y="268" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1e3a8a">Membro estático (da classe, não do objeto): sublinhado</text>
+<rect x="23" y="294" width="460" height="89.5" rx="0" fill="#000" opacity="0.07"/>
+<rect x="20" y="290" width="460" height="89.5" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<rect x="20" y="290" width="460" height="34" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="250.0" y="314" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#1f2937">ClienteService</text>
+<text x="30" y="348.4875" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">+ buscarPorCpf(cpf: String): Cliente</text>
+<text x="30" y="370.2375" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937" text-decoration="underline">~ isCpfValido(cpf: String): boolean</text>
+<text x="600" y="268" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1e3a8a">Pacote</text>
+<rect x="600" y="290" width="84.19999999999999" height="26" rx="0" fill="#e0e7ff" stroke="#1e3a8a" stroke-width="1.6"/>
+<text x="612" y="308" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="bold" text-anchor="start" fill="#1e3a8a">service</text>
+<rect x="603" y="320" width="250" height="84" rx="0" fill="#000" opacity="0.07"/>
+<rect x="600" y="316" width="250" height="84" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="616" y="346.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">ClienteService</text>
+<text x="616" y="366.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">VeiculoService</text>
+<text x="880" y="268" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1e3a8a">Nota</text>
+<path d="M880,290 H1126 L1140,304 V400 H880 Z" fill="#fffbeb" stroke="#b45309" stroke-width="1.4"/>
+<path d="M1126,290 V304 H1140" fill="none" stroke="#b45309" stroke-width="1.4"/>
+<text x="892" y="312.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">Comentário ligado a um</text>
+<text x="892" y="333.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">elemento por uma linha</text>
+<text x="892" y="354.0" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#1f2937">tracejada.</text>
+<text x="250" y="438" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#b45309">static boolean isCpfValido(...)</text>
+<text x="725" y="438" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#b45309">package ...service;</text>
+<text x="1010" y="438" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="normal" text-anchor="middle" fill="#b45309">// comentário</text>
+<text x="20" y="462" font-family="Noto Sans, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#4b5563" font-style="italic">Em laranja: o equivalente em Java.</text>
+</svg>
