@@ -16,7 +16,8 @@ Tudo — código, identificadores, documentos e slides — é escrito em **portu
 | `aula-requisitos-para-codigo_parte1.md` / `_parte2.md` | Slides **Marp** (parte 1: requisitos → código; parte 2: padrões de projeto). PDFs exportados ao lado. |
 | `img/` | Diagramas dos slides. Os da seção de classes da parte 1 vêm do draw.io (`img/drawio/*.drawio` → `img/<nome>.svg`); os da parte 2 e da notação de casos de uso, de `img/gerar_diagramas.py`; os mais antigos da parte 1 são PNG exportados do SVG de mesmo nome. |
 | `.claude/agents/uml-drawio.md` | Agente que desenha UML em draw.io no padrão visual dos slides (notação, estilo, processo e checklist). |
-| `consultas-e-montagem-de-objetos.md` | Material de apoio sobre DAO: JOIN × consultas separadas × consultas em lote (N+1). |
+| `consultas-e-montagem-de-objetos.md` | Material de apoio sobre DAO: JOIN × consultas separadas × consultas em lote (N+1). Exemplo próprio (Cliente/Pedido/ItemPedido), não a locadora; figuras `img/dao-*.svg` vêm de `img/drawio/dao-*.drawio`. O código dos blocos foi compilado e executado contra H2. |
+| `aula-consultas-e-montagem-de-objetos.md` | Slides **Marp** sobre o material acima (mesmo estilo da parte 1), com PDF ao lado. |
 | `modelo-documento-de-requisitos.docx` | Modelo Word de documento de requisitos para os alunos. |
 
 ## Comandos
