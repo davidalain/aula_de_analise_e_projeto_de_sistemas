@@ -2,9 +2,9 @@
 
 | Campo | Valor |
 |---|---|
-| Versão | 1.2 |
-| Data | 27/10/2026 |
-| Referências | [Diagrama de casos de uso](diagrama_caso_de_uso.drawio), [Diagrama de classes](diagrama-classes.drawio), [projeto `locadora`](locadora/README.md) |
+| Versão | 1.4 |
+| Data | 02/12/2026 |
+| Referências | [Diagrama de casos de uso](diagrama_caso_de_uso.drawio), [Diagrama de classes](diagrama-classes.drawio), [projeto `locadora-veiculos`](locadora-veiculos/README.md) |
 
 ## Histórico de revisões
 
@@ -13,6 +13,8 @@
 | 1.0 | 27/10/2026 | Versão inicial, derivada do diagrama de casos de uso. |
 | 1.1 | 27/10/2026 | «include» Calcular valor total passa a partir de Alugar, Atualizar locação e Devolver (não mais de Consultar locações), conforme o diagrama corrigido. Referência ao diagrama de classes. |
 | 1.2 | 27/10/2026 | RNF03: o CRUD genérico passa a ser definido só por interfaces; cada serviço implementa `Service<T>` diretamente. |
+| 1.3 | 01/12/2026 | RF13 removido (listar só os veículos disponíveis): a disponibilidade é informada na consulta de veículos (RF11). RF11 com a ordenação por marca e modelo; UC03 com a exceção de locação inexistente; matriz de rastreabilidade e referência ao projeto `locadora-veiculos` atualizadas. |
+| 1.4 | 02/12/2026 | «include» Verificar disponibilidade do veículo passa a partir também de Consultar veículos, que informa a disponibilidade de cada veículo (RF11, RF24, RN16). |
 
 ---
 
@@ -31,7 +33,7 @@ O sistema apoia o atendimento de uma locadora de veículos, permitindo:
 
 - manter o cadastro de **clientes** e de **veículos**;
 - registrar o **aluguel** de veículos, sua **devolução** e o **cálculo do valor** a pagar;
-- consultar clientes, veículos (inclusive os disponíveis) e locações.
+- consultar clientes, veículos (com a indicação de disponibilidade) e locações.
 
 Nesta versão o sistema **não possui interface com o usuário**: as funcionalidades são expostas por uma
 camada de serviço de alto nível (Facade), que poderá ser usada futuramente por uma interface web,
@@ -108,9 +110,9 @@ Prioridade: **Essencial** (sem ele o sistema não cumpre seu propósito), **Impo
 | RF08 | O sistema deve permitir **cadastrar** um veículo informando placa, marca, modelo, ano e valor da diária. | Cadastrar veículo | Essencial |
 | RF09 | O sistema deve permitir **atualizar** os dados de um veículo cadastrado. | Atualizar veículo | Essencial |
 | RF10 | O sistema deve permitir **remover** um veículo. | Remover veículo | Importante |
-| RF11 | O sistema deve permitir **consultar** todos os veículos, informando se cada um está disponível. | Consultar veículos | Essencial |
+| RF11 | O sistema deve permitir **consultar** todos os veículos, ordenados por marca e modelo, informando se cada um está disponível (RF24, RN16). | Consultar veículos | Essencial |
 | RF12 | O sistema deve permitir consultar um veículo pela **placa**. | Consultar veículos | Essencial |
-| RF13 | O sistema deve permitir listar apenas os veículos **disponíveis** para locação. | Consultar veículos | Importante |
+| RF13 | *Removido na versão 1.3.* A disponibilidade de cada veículo é informada na consulta de veículos (RF11). | — | — |
 | RF14 | Ao cadastrar ou atualizar um veículo, o sistema deve **validar os dados do veículo**, inclusive a placa (RN04–RN06). | «include» Validar dados do veículo (placa) | Essencial |
 
 ### 3.3. Gestão de Locações
@@ -126,7 +128,7 @@ Prioridade: **Essencial** (sem ele o sistema não cumpre seu propósito), **Impo
 | RF21 | O sistema deve permitir consultar as locações de um cliente, informado pelo CPF. | Consultar locações | Importante |
 | RF22 | O sistema deve permitir consultar apenas as locações **ativas**. | Consultar locações | Importante |
 | RF23 | Ao alugar ou atualizar uma locação, o sistema deve **validar os dados da locação** (RN07–RN09). | «include» Validar dados da locação | Essencial |
-| RF24 | Ao alugar ou atualizar uma locação, o sistema deve **verificar a disponibilidade do veículo** (RN10). | «include» Verificar disponibilidade do veículo | Essencial |
+| RF24 | Ao alugar ou atualizar uma locação e ao consultar veículos, o sistema deve **verificar a disponibilidade do veículo** (RN10, RN16). | «include» Verificar disponibilidade do veículo | Essencial |
 | RF25 | O sistema deve **calcular o valor total** da locação (RN11) ao alugar, ao atualizar e ao devolver. As consultas exibem o valor gravado na última dessas operações. | «include» Calcular valor total da locação | Essencial |
 
 ---
@@ -150,7 +152,7 @@ Prioridade: **Essencial** (sem ele o sistema não cumpre seu propósito), **Impo
 | RN13 | A **devolução** só é permitida para locação ATIVA, e a data de devolução não pode ser anterior à data de início. A devolução muda o status para **FINALIZADA**, libera o veículo e recalcula o valor total pela data efetiva. | RF17 |
 | RN14 | Uma locação **FINALIZADA não pode ser alterada**. | RF16 |
 | RN15 | Um cliente ou veículo que **possua locações** (ativas ou finalizadas) não pode ser removido, para preservar o histórico. | RF03, RF10 |
-| RN16 | Um veículo está **disponível** quando não possui locação ATIVA. | RF11, RF13 |
+| RN16 | Um veículo está **disponível** quando não possui locação ATIVA. | RF11, RF24 |
 
 ---
 
@@ -236,7 +238,8 @@ Prioridade: **Essencial** (sem ele o sistema não cumpre seu propósito), **Impo
 
 **Fluxos alternativos / exceções**
 
-- **2a.** Locação finalizada: o sistema informa que ela não pode ser alterada.
+- **2a.** Locação inexistente: o sistema informa que ela não foi encontrada.
+- **2b.** Locação finalizada: o sistema informa que ela não pode ser alterada.
 - **3a.** Mesmas exceções de UC01 (passos 2a a 4a).
 
 ### UC04 — Cadastrar cliente
@@ -334,7 +337,7 @@ Prioridade: **Essencial** (sem ele o sistema não cumpre seu propósito), **Impo
 | Cadastrar veículo | RF08, RF14 | RN04–RN06 | `cadastrarVeiculo` |
 | Atualizar veículo | RF09, RF14 | RN04–RN06 | `atualizarVeiculo` |
 | Remover veículo | RF10 | RN15 | `removerVeiculo` |
-| Consultar veículos | RF11–RF13 | RN16 | `consultarVeiculos`, `consultarVeiculoPorPlaca`, `consultarVeiculosDisponiveis` |
+| Consultar veículos | RF11, RF12, RF24 | RN16 | `consultarVeiculos`, `consultarVeiculoPorPlaca` |
 | Alugar veículo | RF15, RF23–RF25 | RN07–RN12 | `alugarVeiculo` |
 | Atualizar locação | RF16, RF23–RF25 | RN07–RN11, RN14 | `atualizarLocacao` |
 | Devolver veículo | RF17, RF25 | RN11, RN13 | `devolverVeiculo` |

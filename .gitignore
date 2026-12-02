@@ -12,3 +12,6 @@ locadora-veiculos.zip
 # Banco H2 em arquivo, se gerado
 *.mv.db
 *.trace.db
+
+# Prévias PNG geradas por img/exportar_drawio.py --png
+img/drawio/previa/

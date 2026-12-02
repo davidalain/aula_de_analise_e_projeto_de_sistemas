@@ -14,13 +14,10 @@ Tudo — código, identificadores, documentos e slides — é escrito em **portu
 | `documento-de-requisitos.md` | Fonte dos identificadores **RF01–RF25, RN01–RN16, RNF01–RNF10**, citados no código, nos testes e nos slides. |
 | `diagrama_caso_de_uso.drawio`, `diagrama-classes.drawio` | Diagramas UML; devem refletir o código atual. |
 | `aula-requisitos-para-codigo_parte1.md` / `_parte2.md` | Slides **Marp** (parte 1: requisitos → código; parte 2: padrões de projeto). PDFs exportados ao lado. |
-| `img/` | Diagramas dos slides. Os novos (parte 2, notação UML, pacotes) são SVG referenciados direto nos slides e gerados por `img/gerar_diagramas.py`; os mais antigos da parte 1 são PNG exportados do SVG de mesmo nome. |
+| `img/` | Diagramas dos slides. Os da seção de classes da parte 1 vêm do draw.io (`img/drawio/*.drawio` → `img/<nome>.svg`); os da parte 2 e da notação de casos de uso, de `img/gerar_diagramas.py`; os mais antigos da parte 1 são PNG exportados do SVG de mesmo nome. |
+| `.claude/agents/uml-drawio.md` | Agente que desenha UML em draw.io no padrão visual dos slides (notação, estilo, processo e checklist). |
 | `consultas-e-montagem-de-objetos.md` | Material de apoio sobre DAO: JOIN × consultas separadas × consultas em lote (N+1). |
 | `modelo-documento-de-requisitos.docx` | Modelo Word de documento de requisitos para os alunos. |
-
-Os READMEs (`README.md` e `locadora-veiculos/README.md`) ainda citam a pasta antiga `locadora/` e colocam
-`ConnectionFactory`/`DataAccessException` em `dao/` e `RegraNegocioException` em `service/`. A estrutura real
-está descrita abaixo.
 
 ## Comandos
 
@@ -52,9 +49,14 @@ ELECTRON_RUN_AS_NODE=1 /usr/share/code/code \
 Para PDF, acrescente `--pdf --allow-local-files` (sem `--allow-local-files` as imagens de `img/` não entram) e
 `CHROME_PATH=/usr/bin/google-chrome`.
 
-Para regerar os diagramas SVG (pacotes, arquitetura, padrões e notação UML), edite e rode `python3 img/gerar_diagramas.py`.
-Os demais SVGs (`caminho-requisitos-codigo`, `casos-de-uso-alugar`, `extend-multa`, `classe-veiculo`, `associacao-locacao`,
-`heranca-realizacao`) são editados à mão. Para exportar um SVG em PNG (resolução dobrada, `W`/`H` = `width`/`height` do SVG):
+Diagramas UML da seção de classes (anatomia, classificadores, relacionamentos, multiplicidade, `card-*`, herança,
+pacotes): edite `img/drawio/<nome>.drawio` (no draw.io/VS Code ou à mão; XML não comprimido) e exporte com
+`python3 img/exportar_drawio.py --png <nome>`, que grava `img/<nome>.svg` e uma prévia em `img/drawio/previa/`
+(ignorada pelo git). O exportador usa o viewer da extensão `hediet.vscode-drawio` no Chrome headless. Para desenhar
+diagramas novos, siga `.claude/agents/uml-drawio.md`.
+Os da parte 2 e da notação de casos de uso: edite e rode `python3 img/gerar_diagramas.py`.
+Os demais SVGs (`caminho-requisitos-codigo`, `casos-de-uso-alugar`, `extend-multa`, `classe-veiculo`, `associacao-locacao`)
+são editados à mão. Para exportar um SVG em PNG (resolução dobrada, `W`/`H` = `width`/`height` do SVG):
 
 ```bash
 google-chrome --headless=new --hide-scrollbars --force-device-scale-factor=2 \

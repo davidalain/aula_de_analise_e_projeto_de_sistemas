@@ -90,6 +90,7 @@ public class VeiculoService implements Service<Veiculo> {
                 .orElseThrow(() -> new RegraNegocioException("Veículo não encontrado com a placa " + placa));
     }
 
+    /** «include» Verificar disponibilidade do veículo, a partir de Consultar veículos (RF24, RN16). */
     public boolean estaDisponivel(Long veiculoId) {
         return !locacaoRepository.existeLocacaoAtivaDoVeiculo(veiculoId, null);
     }

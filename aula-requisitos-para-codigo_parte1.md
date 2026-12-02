@@ -115,7 +115,7 @@ Ao final da aula, você será capaz de:
 | Requisitos | `documento-de-requisitos.md` |
 | Casos de uso | `diagrama_caso_de_uso.drawio` |
 | Classes | `diagrama-classes.drawio` |
-| Código | `locadora/src/main/java/br/com/locadora/` |
+| Código | `locadora-veiculos/src/main/java/br/com/locadora/` |
 
 ---
 
@@ -379,7 +379,8 @@ public class LocacaoService implements Service<Locacao> {
 |---|---|---|
 | Validar dados do cliente (CPF) | Cadastrar e Atualizar cliente | `ClienteService.validar` |
 | Validar dados do veículo (placa) | Cadastrar e Atualizar veículo | `VeiculoService.validar` |
-| Validar dados da locação + Verificar disponibilidade | Alugar e Atualizar locação | `LocacaoService.validar` |
+| Validar dados da locação | Alugar e Atualizar locação | `LocacaoService.validar` |
+| Verificar disponibilidade do veículo | Alugar, Atualizar locação e **Consultar veículos** | `LocacaoRepository.existeLocacaoAtivaDoVeiculo` |
 | Calcular valor total | Alugar, Atualizar e Devolver | `LocacaoService.calcularValorTotal` |
 
 ```java
@@ -550,7 +551,7 @@ public Locacao devolverVeiculo(Long locacaoId, LocalDate dataDevolucao) {
 
 ## 🔗 Relacionamentos (4/5): no projeto, com tipos genéricos
 
-![Realização e generalização com tipos genéricos w:720](img/heranca-realizacao.png)
+![Realização e generalização com tipos genéricos w:1000](img/heranca-realizacao.svg)
 
 ```java
 class ClienteService        implements Service<Cliente>     // realização, T = Cliente
@@ -929,6 +930,7 @@ CREATE TABLE item_acessorio (
 
 - Cada **pacote UML** é um **`package` Java** e uma **pasta**
 - As dependências entre pacotes apontam **sempre para baixo**: a Facade usa o Service, nunca o contrário
+- A exceção é a Facade, **raiz de composição**: ela só **cria** («create») os DAOs e a `ConnectionFactory` para montar as camadas
 
 <div class="alerta">
 

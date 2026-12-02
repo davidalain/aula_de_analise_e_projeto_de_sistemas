@@ -15,7 +15,7 @@ método por caso de uso.
 | [`diagrama_caso_de_uso.drawio`](diagrama_caso_de_uso.drawio) | Diagrama de casos de uso: ator Atendente, 13 casos de uso e os «include». |
 | [`diagrama-classes.drawio`](diagrama-classes.drawio) | Diagrama de classes da implementação, organizado por pacote. |
 | [`consultas-e-montagem-de-objetos.md`](consultas-e-montagem-de-objetos.md) | Material de apoio sobre o padrão DAO: JOIN, consultas separadas e consultas em lote. |
-| [`locadora/`](locadora/) | Código-fonte Java (projeto Maven). Detalhes da arquitetura em [`locadora/README.md`](locadora/README.md). |
+| [`locadora-veiculos/`](locadora-veiculos/) | Código-fonte Java (projeto Maven). Detalhes da arquitetura em [`locadora-veiculos/README.md`](locadora-veiculos/README.md). |
 
 Os arquivos `.drawio` abrem em [diagrams.net](https://app.diagrams.net) ou no VS Code com a extensão
 *Draw.io Integration*.
@@ -25,7 +25,7 @@ Os arquivos `.drawio` abrem em [diagrams.net](https://app.diagrams.net) ou no VS
 O ator **Atendente** pode:
 
 - **Clientes:** cadastrar, atualizar, remover e consultar (todos, por CPF ou por trecho do nome).
-- **Veículos:** cadastrar, atualizar, remover e consultar (todos, por placa ou só os disponíveis).
+- **Veículos:** cadastrar, atualizar, remover e consultar (todos ou por placa), com a indicação de disponibilidade.
 - **Locações:** alugar um veículo, atualizar a locação, devolver o veículo, remover e consultar
   (todas, por id, por cliente ou só as ativas).
 
@@ -57,16 +57,18 @@ LocadoraFacade  →  Service  →  Repository  →  DAO  →  banco H2 (JDBC)
 
 O CRUD é genérico nas três camadas inferiores: `DAO<T>`, `Repository<T>` e `Service<T>` definem `inserir`,
 `buscarPorId`, `listarTodos`, `atualizar` e `remover`. As operações adicionais têm nomes próprios, como
-`buscarPorCpf`, `listarDisponiveis`, `alugarVeiculo` e `devolverVeiculo`.
+`buscarPorCpf`, `buscarPorPlaca`, `alugarVeiculo` e `devolverVeiculo`.
 
 ```
-locadora/src/main/java/br/com/locadora/
+locadora-veiculos/src/main/java/br/com/locadora/
 ├── Aplicacao.java   demonstração dos casos de uso
 ├── facade/          LocadoraFacade
 ├── dto/             ClienteDTO, VeiculoDTO, LocacaoDTO
-├── service/         Service<T>, Cliente/Veiculo/LocacaoService, RegraNegocioException
+├── service/         Service<T>, Cliente/Veiculo/LocacaoService
 ├── repository/      Repository<T>, Cliente/Veiculo/LocacaoRepository
-├── dao/             DAO<T>, Cliente/Veiculo/LocacaoDao, ConnectionFactory, DataAccessException
+├── dao/             DAO<T>, Cliente/Veiculo/LocacaoDao
+├── conn/            ConnectionFactory
+├── exception/       RegraNegocioException, DataAccessException
 └── model/           Cliente, Veiculo, Locacao, StatusLocacao
 ```
 
@@ -88,7 +90,7 @@ cd locadora
 mvn test
 ```
 
-Os testes ficam em `locadora/src/test`. O `LocadoraFacadeTest` percorre todas as camadas sobre um banco H2
+Os testes ficam em `locadora-veiculos/src/test`. O `LocadoraFacadeTest` percorre todas as camadas sobre um banco H2
 novo a cada teste. O `ValidacaoTest` cobre as regras de CPF e de placa.
 
 ### Demonstração

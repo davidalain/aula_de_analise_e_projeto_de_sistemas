@@ -9,9 +9,11 @@ Facade  →  Service  →  Repository  →  DAO (SQL explícito)  →  H2
 
 ```
 model/       Cliente, Veiculo, Locacao, StatusLocacao
-dao/         DAO<T>, ConnectionFactory, ClienteDao, VeiculoDao, LocacaoDao, DataAccessException
+dao/         DAO<T>, ClienteDao, VeiculoDao, LocacaoDao
+conn/        ConnectionFactory
+exception/   RegraNegocioException, DataAccessException
 repository/  Repository<T>, ClienteRepository, VeiculoRepository, LocacaoRepository
-service/     Service<T>, ClienteService, VeiculoService, LocacaoService, RegraNegocioException
+service/     Service<T>, ClienteService, VeiculoService, LocacaoService
 facade/      LocadoraFacade
 dto/         ClienteDTO, VeiculoDTO, LocacaoDTO
 ```
@@ -30,7 +32,7 @@ dto/         ClienteDTO, VeiculoDTO, LocacaoDTO
 - `DAO<T>`, `Repository<T>` e `Service<T>`: `inserir`, `buscarPorId`, `listarTodos`, `atualizar`, `remover`.
 - Cada classe concreta implementa a interface da sua camada (por exemplo, `ClienteService implements Service<Cliente>`).
   Nos serviços, `inserir` e `atualizar` chamam um método privado `validar`, que concentra as regras da entidade.
-- Os métodos adicionais têm outros nomes: `buscarPorCpf`, `buscarPorPlaca`, `listarDisponiveis`,
+- Os métodos adicionais têm outros nomes: `buscarPorCpf`, `buscarPorPlaca`, `estaDisponivel`,
   `alugarVeiculo`, `devolverVeiculo`, `calcularValorTotal`, ...
 
 ## Casos de uso
